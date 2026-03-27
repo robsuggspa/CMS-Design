@@ -12,6 +12,7 @@ import {
   GetStartedIcon,
   HeartIcon,
   HospiceIcon,
+  HospitalIcon,
   InfoCircleOutlineIcon,
   PharmacyIcon,
   PiggyBankIcon,
@@ -99,6 +100,11 @@ const iconData = [
     defaultTitle: 'Hospice',
     component: <HospiceIcon />,
     name: 'HospiceIcon',
+  },
+  {
+    defaultTitle: 'Hospital',
+    component: <HospitalIcon />,
+    name: 'HospitalIcon',
   },
   {
     defaultTitle: 'Information',
