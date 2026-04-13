@@ -1,6 +1,7 @@
 import {
   AboutIcon,
   AbuseIcon,
+  BinocularsIcon,
   BirthingFriendlyIcon,
   CheckShieldIcon,
   CostsCircleIcon,
@@ -40,6 +41,11 @@ const iconData = [
     defaultTitle: 'Abuse',
     component: <AbuseIcon />,
     name: 'AbuseIcon',
+  },
+  {
+    defaultTitle: 'Binoculars',
+    component: <BinocularsIcon />,
+    name: 'BinocularsIcon',
   },
   {
     defaultTitle: 'Birthing Friendly',
