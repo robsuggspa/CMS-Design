@@ -18,6 +18,7 @@ import {
   NursingHomeIcon,
   PharmacyIcon,
   PiggyBankIcon,
+  ResourcesIcon,
   RoundedStarIcon,
   SwipeIcon,
   TeletypewriterIcon,
@@ -132,6 +133,11 @@ const iconData = [
     defaultTitle: 'Piggy Bank',
     component: <PiggyBankIcon />,
     name: 'PiggyBankIcon',
+  },
+  {
+    defaultTitle: 'Resources',
+    component: <ResourcesIcon />,
+    name: 'ResourcesIcon',
   },
   {
     defaultTitle: '[variation] Star',
